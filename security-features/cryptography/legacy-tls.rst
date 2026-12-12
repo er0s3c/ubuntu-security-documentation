@@ -36,7 +36,7 @@ Legacy TLS re-enablement (not recommended)
 -------------------------------------------
 
 .. warning::
-**Security risk**
+   **Security risk**
 
    Re-enabling TLS 1.0/1.1 significantly reduces security and exposes systems to serious vulnerabilities. Only use as a temporary measure for critical legacy compatibility.
 

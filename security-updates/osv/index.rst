@@ -1223,17 +1223,21 @@ version of the tracker:
 * ``not-affected``: The source package (for the given release), while related
   to the CVE in some way, is not affected by the vulnerability. This can happen
   for many reasons, such as:
-    * The vulnerable code isn't present in that version of the source package.
-    * The source package is only vulnerable in a different OS.
-    * The vulnerability is for older versions of the source package.
+
+  * The vulnerable code isn't present in that version of the source package.
+  * The source package is only vulnerable in a different OS.
+  * The vulnerability is for older versions of the source package.
+
 * ``needs-triage``: The Ubuntu Security Team hasn't evaluated the
   vulnerability yet.
 * ``needed``: The package in scope is vulnerable to this CVE.
 * ``released``: The vulnerability is patched in the specified version.
 * ``ignored``: The Ubuntu Security Team isn't going to patch this
   vulnerability. This can happen for multiple reasons, such as:
-    * The Ubuntu release is end-of-life.
-    * The actual fix is hard to backport and can lead to regressions.
+
+  * The Ubuntu release is end-of-life.
+  * The actual fix is hard to backport and can lead to regressions.
+
 * ``pending``: The fix is currently ready and just awaiting publishing.
 * ``deferred``: As of the date of investigation, the source package is known
   to be vulnerable but there is no fix available upstream.

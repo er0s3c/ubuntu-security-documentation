@@ -1371,9 +1371,9 @@ Ubuntu 20.04 LTS (Focal Fossa)
      -
      - CMAC
      - 128
-  *  - 
+   * -
      - Authentication/integrity check
-     - 
+     -
      - Gosthash94
      - 256
    * -
