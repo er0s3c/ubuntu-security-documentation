@@ -5,14 +5,14 @@ Thank you for your interest in contributing to Ubuntu Security documentation.
 We welcome improvements to technical accuracy, clarity, examples, and
 reStructuredText formatting.
 
-Before making a substantial change, check the open issues_ to see whether the
-topic is already being discussed. For questions about the project, contact the
+Before making a substantial change, check the `open issues`_ to see whether
+the topic is already being discussed. For questions about the project, contact the
 Ubuntu Security Team using the details in the repository README_.
 
 Code of conduct
 ---------------
 
-All contributors are expected to follow the Ubuntu Code of Conduct_.
+All contributors are expected to follow the `Ubuntu Code of Conduct`_.
 
 Documentation environment
 -------------------------
@@ -53,7 +53,7 @@ the live preview.
 Pull requests
 -------------
 
-1. Fork the Ubuntu Security documentation repository_.
+1. Fork the `Ubuntu Security documentation repository`_.
 2. Create a branch for one logical change.
 3. Make the change and run the relevant checks described above.
 4. Open a pull request against the main branch.
@@ -67,7 +67,7 @@ a documentation preview.
 Commit sign-off
 ---------------
 
-This project uses the Developer Certificate of Origin (DCO) 1.1 standard_.
+This project uses the Developer Certificate of Origin (`DCO 1.1 standard`_).
 Sign off each commit with the --signoff option. The sign-off certifies that
 you have the right to submit the contribution under the project's terms.
 
